@@ -1,0 +1,30 @@
+functionsDirectory = "C:\\Users\\Ranje\\Desktop\\LAQTA_Hackathon_No_Export\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "C:\\Users\\Ranje\\Desktop\\LAQTA_Hackathon_No_Export\\public"
+publishOrigin = "config"
+base = "C:\\Users\\Ranje\\Desktop\\LAQTA_Hackathon_No_Export"
+functions = "C:\\Users\\Ranje\\Desktop\\LAQTA_Hackathon_No_Export\\netlify\\functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[functions]
+
+  [functions."*"]
+  node_bundler = "esbuild"
